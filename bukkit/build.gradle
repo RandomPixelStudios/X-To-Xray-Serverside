@@ -1,0 +1,9 @@
+repositories {
+    maven { url = "https://hub.spigotmc.org/nexus/content/repositories/snapshots/" }
+}
+
+dependencies {
+    compileOnly "org.spigotmc:spigot-api:${spigot_api_version}"
+    // Part of every server; only needed to compile.
+    compileOnly "io.netty:netty-transport:${netty_version}"
+}
