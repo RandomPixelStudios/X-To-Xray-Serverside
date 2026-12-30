@@ -7,3 +7,8 @@ dependencies {
     // Part of every server; only needed to compile.
     compileOnly "io.netty:netty-transport:${netty_version}"
 }
+
+// The name shows all supported servers.
+base {
+    archivesName = "xtoxray-server-paper-spigot-purpur-folia"
+}

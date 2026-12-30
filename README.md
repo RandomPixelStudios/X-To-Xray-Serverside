@@ -4,7 +4,7 @@ Install one of these plugins if your server does not run Fabric. As on a Fabric 
 
 | Server | Jar | Folder on the server |
 | --- | --- | --- |
-| Paper, Purpur, Folia, Spigot (Bukkit) | `xtoxray-server-bukkit-2027.1.jar` | `plugins` |
+| Paper, Purpur, Folia, Spigot (Bukkit) | `xtoxray-server-paper-spigot-purpur-folia-2027.1.jar` | `plugins` |
 | SpongeVanilla (API 19 to 22) | `xtoxray-server-sponge-2027.1.jar` | `mods` |
 
 - Minecraft 26.1.x to 26.4.x, Java 25.
